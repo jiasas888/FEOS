@@ -24,6 +24,13 @@
     border: 1px solid rgba(255,255,255,0.1);
     margin-top: 20px;
   }
+  #dlbtn{
+    height: 50px;
+    width: 100px;
+    border-radius: 12px;
+    background-color:rgba(255,255,255,0.3);
+    border: 1px solid rgba(255,255,255,0.1);
+  }
   </style>
   <body>	
   <center>
@@ -31,9 +38,11 @@
   <div id="zhu_box" class="zhubox">
   <br>
   <p>此网站是FEOS系统官方网站</p>
+  <button id="dlbtn" onclick="dl();">点我去下载</button>
   </div>
   <div>
   <!--大版本页面-->
+  <button id="feos_class_2026" class="class_btn" onclick="openfeosaaa();">FEOS 2026</button>
   <button id="feos_class_four" class="class_btn" onclick="openfeosfour();">FEOS 4</button>
   <button id="feos_class_three" class="class_btn" onclick="openfeosthree();">FEOS 3</button>
   <button id="feos_class_two" class="class_btn" onclick="openfeostwo()">FEOS 2</button>
@@ -42,6 +51,9 @@
   </center>
   </body>
   <script>
+    function openfeosaaa() {
+      window.open("feos_aaa.html");
+    }
     function openfeosone() {
       window.open("feos_one.html");
     }
@@ -53,6 +65,9 @@
     }
     function openfeosfour() {
       window.open("feos_four.html");
+    }
+    function dl() {
+      window.open("https://github.com/jiasas888/FEOS")
     }
   </script>
 </html>
